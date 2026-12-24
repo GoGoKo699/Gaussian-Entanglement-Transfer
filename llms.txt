@@ -1,0 +1,17 @@
+# Gaussian entanglement transfer
+
+> Two isolated labs compress one symmetric squeezed thermal pair into equal local memories. At fixed positive received brightness, the best retained negativity fraction vanishes inversely with the logarithm of inverse input negativity for qubits. A third level keeps a finite fraction.
+
+## Reading routes
+
+- [Overview](README.md) gives the device comparison, operating assumptions, numerical example and commands.
+- [Theorem](science/README.md) defines the optimization. This is ordinary negativity, one copy, unconditional output and arbitrary parameter-dependent local channels without messages or shared entanglement.
+- [Optical model](science/spectrum.md) establishes the trace-class signed expansion and the first two difference sectors. The beam splitter there changes coordinates only.
+- [Construction](science/receiver.md) specifies the doublet rotations, their ideal number-selective control and finite bound. Their number is distinct from the output dimension.
+- [Converse](science/converse.md) controls arbitrary environments. Read both Schmidt-amplitude cases before quoting the asymptotic optimum.
+- [Flags and scope](science/flag.md) gives the exact flagged output, the alternative with two transmitted bits, and the pure-state path where brightness vanishes.
+- [Background](learning/README.md) translates the Gaussian conventions and [milestones](learning/milestones.md) connect them to the two parts of the proof.
+- [Prior results](references/README.md) and [references](references/sources.bib) distinguish specific interactions, continuous reservoirs and distillation.
+- [Verification](verification/README.md) explains the [exact tests](verification/check_transfer.py) and [independent physical simulation](verification/validate_physical.py). Finite examples do not certify a uniform bound over channels.
+
+The achieved numerical values are for explicit devices. The theorem determines asymptotic order. Its constants may depend on the fixed local brightness.
