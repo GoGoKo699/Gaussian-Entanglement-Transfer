@@ -9,7 +9,7 @@ This statement holds for one symmetric two-mode squeezed thermal state as its in
 | Two levels | $`\Theta_n(\varepsilon/\log(1/\varepsilon))`$ | Tune a sequence of excitation-exchange rotations |
 | Three levels | $`\Theta_n(\varepsilon)`$ | Keep a separate failure level |
 
-The logarithm is the cost of squeezing the result into the final two qubits. Unlimited private workspace during the transfer cannot eliminate it. Exchanging one success bit each way also restores linear scaling with qubits.
+The loss comes from the limit on what the labs retain. Unlimited private workspace during the transfer cannot eliminate it. Exchanging one success bit each way also restores linear scaling with qubits.
 
 [Theorem and proof map](science/README.md) · [Learning guide](learning/README.md) · [30 milestones](learning/milestones.md) · [Related work](references/README.md) · [Checks](verification/README.md)
 
